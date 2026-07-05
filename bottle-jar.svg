@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4ECFA"/>
+      <stop offset="40%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B8DCF5"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0B5ED7" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect x="115" y="10" width="70" height="30" rx="6" fill="#0B5ED7"/>
+  <rect x="125" y="38" width="50" height="12" rx="3" fill="#0A2540" opacity="0.2"/>
+  <path d="M125 50 L125 80 Q125 90 135 90 L165 90 Q175 90 175 80 L175 50 Z" fill="url(#glass)" stroke="#A8D4F0" stroke-width="1"/>
+  <path d="M105 90 Q85 100 80 130 L70 340 Q65 370 90 385 L210 385 Q235 370 230 340 L220 130 Q215 100 195 90 Z" fill="url(#glass)" stroke="#A8D4F0" stroke-width="1"/>
+  <path d="M85 180 L75 340 Q72 360 90 375 L210 375 Q228 360 225 340 L215 180 Z" fill="url(#water)"/>
+  <rect x="95" y="200" width="110" height="120" rx="6" fill="#0B5ED7"/>
+  <text x="150" y="240" text-anchor="middle" font-family="Poppins" font-size="16" font-weight="700" fill="#FFF">Waterlyi</text>
+  <text x="150" y="262" text-anchor="middle" font-family="Inter" font-size="9" fill="#38BDF8" letter-spacing="2">AQUA MINERALS</text>
+  <text x="150" y="290" text-anchor="middle" font-family="Inter" font-size="10" fill="#EAF6FF">20 Litre</text>
+  <path d="M88 120 Q85 250 82 360" stroke="#FFF" stroke-width="3" opacity="0.4" fill="none"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 260" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#D4ECFA"/><stop offset="50%" stop-color="#FFF"/><stop offset="100%" stop-color="#B8DCF5"/></linearGradient>
+    <linearGradient id="w" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/><stop offset="100%" stop-color="#0B5ED7" stop-opacity="0.1"/></linearGradient>
+  </defs>
+  <rect x="32" y="6" width="36" height="16" rx="4" fill="#0B5ED7"/>
+  <path d="M36 22 L36 38 Q36 44 42 44 L58 44 Q64 44 64 38 L64 22 Z" fill="url(#g)"/>
+  <path d="M28 44 Q22 48 20 58 L16 220 Q14 240 28 248 L72 248 Q86 240 84 220 L80 58 Q78 48 72 44 Z" fill="url(#g)" stroke="#A8D4F0" stroke-width="0.8"/>
+  <path d="M24 100 L20 220 Q18 235 28 242 L72 242 Q82 235 80 220 L76 100 Z" fill="url(#w)"/>
+  <rect x="26" y="120" width="48" height="60" rx="3" fill="#0B5ED7"/>
+  <text x="50" y="145" text-anchor="middle" font-family="Poppins" font-size="7" font-weight="700" fill="#FFF">Waterlyi</text>
+  <text x="50" y="158" text-anchor="middle" font-family="Inter" font-size="4" fill="#38BDF8">2 Litre</text>
+  <path d="M26 60 Q24 140 22 220" stroke="#FFF" stroke-width="1.5" opacity="0.4" fill="none"/>
+</svg>

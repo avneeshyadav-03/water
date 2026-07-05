@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAF6FF"/>
+      <stop offset="100%" stop-color="#B8DCF5"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#bg)"/>
+  <circle cx="150" cy="120" r="50" fill="#0B5ED7" opacity="0.15"/>
+  <circle cx="150" cy="110" r="40" fill="#1E88E5"/>
+  <text x="150" y="105" text-anchor="middle" font-family="Poppins" font-size="28" font-weight="700" fill="#FFF">RY</text>
+  <text x="150" y="200" text-anchor="middle" font-family="Poppins" font-size="18" font-weight="600" fill="#0A2540">Ravi Yadav</text>
+  <text x="150" y="222" text-anchor="middle" font-family="Inter" font-size="11" fill="#1E88E5">Founder &amp; Managing Director</text>
+</svg>
